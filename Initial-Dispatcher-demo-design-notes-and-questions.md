@@ -1,3 +1,5 @@
+[[Ideas for the message exchange|Ideas for the message exchange]]
+
 Idea for the message exchange:
 
 HLF Process to Dispatcher:
