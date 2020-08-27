@@ -1,5 +1,5 @@
 
-=== Idea for the message exchange ===
+### Ideas for the message exchange
 
 HLF Process to Dispatcher:
 * request for data
@@ -20,6 +20,6 @@ Dispatcher to HLF:
 * acknowledge filter result
   * not sure if we need this, but it would allow the HLF process to know that it is OK to start the process all over again (and drop whatever leftover results it had in memory)
 
-=== Ideas for messaging implementation ===
+### Ideas for messaging implementation
 
-# create placeholders for the message types so that they can be changed when better ideas come along?
+1. create placeholders for the message types so that they can be changed when better ideas come along?
