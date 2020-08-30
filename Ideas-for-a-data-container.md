@@ -14,3 +14,5 @@ Initial idea:
 * uint16_t marker - marker word
 * uint32_t size - fragment size in bytes, includes size of header
 * uint16_t id - unique value for each fragment in a TR or timeslice; for internal DAQ use only (offline should not use this field as a geographic ID)
+* uint32_t checksum
+
