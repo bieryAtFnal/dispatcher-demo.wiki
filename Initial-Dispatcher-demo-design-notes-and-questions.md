@@ -2,7 +2,7 @@
 
 [[Notes from setting up the build infrastructure|Notes on setting up the build infrastructure]]
 
-[[Ideas for the messages that are exchanged|Ideas for the messages that are exchanged]]
+[[Ideas for the messages that are exchanged|Ideas for the messages that are exchanged]] - more relevant to the Dispatcher demo than the DataPackager demo
 
 [[Ideas for reading and writing data|Ideas for reading and writing data]]
 
