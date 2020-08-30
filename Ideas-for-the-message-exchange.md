@@ -1,5 +1,5 @@
 
-### Ideas for the message exchange
+### Ideas for the message that are exchanged
 
 HLF Process to Dispatcher:
 * request for data
