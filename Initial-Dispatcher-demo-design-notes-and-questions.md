@@ -2,8 +2,6 @@
 
 [[Notes on setting up the build infrastructure|Notes on setting up the build infrastructure]]
 
-[[Ideas for the message exchange|Ideas for the message exchange]]
-
 [[Ideas for the messages that are exchanged|Ideas for the messages that are exchanged]]
 
 [[Ideas for reading and writing data|Ideas for reading and writing data]]
