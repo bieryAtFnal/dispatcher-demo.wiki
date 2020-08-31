@@ -25,3 +25,5 @@ Topics to be discussed:
     * and, if dynamic, whether to use a model more like loading DAQModules or instantiating Queues (I suspect the former)
     * again, it will probably be best to simply describe the characteristics of what is desired in regards to instantiating the (initial) HDF5 implementation, rather than looking at any placeholder code.
     * talk with the central libraries team
+
+Dumb question: is there a recommendation for where to define methods (where to put method bodies).  It seems that we have a couple of different examples, so maybe this is allowed to vary.
